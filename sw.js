@@ -2,7 +2,7 @@
    - Programm und Sammlung: zuerst aus dem Netz (immer die neueste Fassung), ohne Netz aus dem Speicher.
    - Die Schriften sind im Programm eingebettet, es gibt keine Verbindung zu Google.
    Bei grösseren Änderungen an dieser Datei die Versionsnummer erhöhen. */
-const CACHE = 'jeopardy-v2';
+const CACHE = 'jeopardy-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
